@@ -1,0 +1,38 @@
+:root {
+  /* Core Palette — Warm Editorial */
+  --bg-ivory: #f5f2ea;
+  --surface-card: #fbf9f4;
+  --surface-muted: #eeeae0;
+  --text-graphite: #292b27;
+  --text-muted: #53564e;
+  --accent-olive: #78816a;
+  --accent-olive-text: #535b47;
+  --accent-olive-tint: rgba(120, 129, 106, 0.12);
+  --accent-terracotta: #b87558;
+  --accent-terracotta-text: #8f533a;
+  --accent-terracotta-tint: rgba(184, 117, 88, 0.12);
+  --border-stone: #ded9ce;
+  --border-stone-strong: #c9c2b4;
+
+  /* Typography */
+  --font-serif: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Layout & Spacing (4/8px scale) */
+  --container-max: 1140px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 88px;
+
+  /* Radii & Transitions */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --transition-fast: 160ms ease;
+}

@@ -1,0 +1,24 @@
+# Unsorted local staging folder
+uploads-pending/*
+!uploads-pending/.gitkeep
+
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# Environment variables
+.env*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

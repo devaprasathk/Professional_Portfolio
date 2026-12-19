@@ -1,0 +1,714 @@
+{
+  "schemaVersion": "1.1",
+  "lastUpdated": "2026-12-19",
+  "profileImage": "assets/profile/profile-portrait.png",
+  "resume": {
+    "file": "assets/resume/deva-prasath-k-resume-2026-12.pdf"
+  },
+  "identity": {
+    "name": "Deva Prasath K",
+    "displayName": "Deva Prasath K",
+    "headline": "Computer Science & Engineering Student | Building Practical Software",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "academicStatus": "First-year B.E. Computer Science and Engineering student",
+    "positioning": "An aspiring software engineer interested in emerging technologies, practical software development, AI-assisted engineering and solving socially relevant problems.",
+    "personalStatement": "I am obsessed with finding simple and practical ways to solve meaningful problems. My interest in AI began around Grade 10, when ChatGPT and Google's Bard (now Gemini) introduced me to a new way of learning and building. I continue exploring how emerging technologies can be applied to scientific research, engineering and real-world challenges. My goal is not simply to learn new technologies, but to understand how to apply them effectively and demonstrate their impact on society.",
+    "engineeringPhilosophy": [
+      "Find the simplest possible solution to problems that genuinely matter.",
+      "Focus on implementation details, usability and practical outcomes.",
+      "Explore emerging technologies rather than limiting learning to conventional coursework.",
+      "Understand how technology can contribute to scientific discovery and societal development.",
+      "Build continuously, experiment, identify failures and improve.",
+      "Prioritize reliable, responsible and safe technology."
+    ]
+  },
+  "contact": {
+    "email": "devprasath2005@gmail.com",
+    "profiles": {
+      "linkedin": "https://www.linkedin.com/in/deva-prasath-k-34b8a142b",
+      "github": "https://github.com/devaprasathk",
+      "leetcode": "https://leetcode.com/u/76WKwEQC1m/",
+      "hackerrank": "https://www.hackerrank.com/profile/devprasath2005",
+      "x": null
+    }
+  },
+  "education": {
+    "undergraduate": {
+      "institution": "KPR Institute of Engineering and Technology",
+      "location": "Coimbatore, Tamil Nadu, India",
+      "degree": "Bachelor of Engineering (B.E.)",
+      "department": "Computer Science and Engineering",
+      "currentYear": "First year",
+      "expectedGraduation": 2030,
+      "cgpa": null
+    },
+    "school": {
+      "name": "Suguna International School",
+      "board": "CBSE",
+      "results": [
+        {
+          "level": "Class 10",
+          "marks": "488/500",
+          "percentage": 97.6
+        },
+        {
+          "level": "Class 12",
+          "marks": "475/500",
+          "percentage": 95.0
+        }
+      ]
+    },
+    "recognition": [
+      {
+        "title": "KPR Merit Scholarship",
+        "amountINR": 50000
+      }
+    ]
+  },
+  "interests": {
+    "primaryProblemAreas": [
+      "AI for scientific research and discovery",
+      "Cybersecurity and system safety",
+      "Reliable and responsible AI",
+      "Healthcare and public health",
+      "Agriculture and rural development"
+    ],
+    "technicalInterests": [
+      "Software engineering",
+      "Product engineering",
+      "AI/ML engineering",
+      "Generative AI",
+      "AI agents and coding agents",
+      "Networking and cloud computing",
+      "Computer vision",
+      "Hardware-software integration"
+    ]
+  },
+  "skills": {
+    "note": "Skill levels reflect self-reported abilities, not independently assessed proficiency.",
+    "programming": [
+      {
+        "name": "Python",
+        "level": "Intermediate"
+      },
+      {
+        "name": "C",
+        "level": "Beginner–Intermediate"
+      },
+      {
+        "name": "JavaScript",
+        "level": "Basic exploration"
+      },
+      {
+        "name": "HTML",
+        "level": "Learned"
+      },
+      {
+        "name": "CSS",
+        "level": "Basic exploration"
+      }
+    ],
+    "webDevelopment": [
+      {
+        "name": "React",
+        "level": "Project exposure"
+      },
+      {
+        "name": "Node.js",
+        "level": "Project exposure"
+      },
+      {
+        "name": "HTML/CSS",
+        "level": "Basic project experience"
+      },
+      {
+        "name": "JavaScript",
+        "level": "Basic exploration"
+      }
+    ],
+    "databasesAndData": [
+      {
+        "name": "MySQL",
+        "level": "Intermediate",
+        "notes": "CRUD, filtering, joins, grouping, subqueries, primary/foreign keys; database design not yet mastered."
+      },
+      {
+        "name": "NumPy",
+        "level": "Basic exposure"
+      },
+      {
+        "name": "Pandas",
+        "level": "Basic exposure"
+      },
+      {
+        "name": "Firebase",
+        "level": "Initial experimentation; unsuccessful integration"
+      }
+    ],
+    "aiAndEmerging": [
+      {
+        "name": "OpenCV",
+        "level": "Earlier project experimentation"
+      },
+      {
+        "name": "AI model integration",
+        "level": "Learning"
+      },
+      {
+        "name": "Generative AI tools",
+        "level": "Regular experimentation"
+      },
+      {
+        "name": "Dataset integration",
+        "level": "Learning"
+      },
+      {
+        "name": "MCP",
+        "level": "Recently discovered; practical proficiency not established"
+      },
+      {
+        "name": "AI-assisted software development",
+        "level": "Practical project experience"
+      }
+    ],
+    "networkingAndHardware": [
+      {
+        "name": "Cisco Packet Tracer",
+        "level": "Started / basic exposure"
+      },
+      {
+        "name": "Cisco Introduction to Cybersecurity",
+        "level": "Digital badge claimed"
+      },
+      {
+        "name": "Arduino",
+        "level": "Experimental hackathon exposure (AI-generated code used; independent programming not established)"
+      }
+    ],
+    "devTools": [
+      "Visual Studio Code",
+      "Dev-C++",
+      "Git",
+      "GitHub",
+      "Google Antigravity"
+    ],
+    "aiToolsExplored": [
+      "ChatGPT",
+      "Google Gemini",
+      "Claude",
+      "GitHub Copilot",
+      "NotebookLM"
+    ]
+  },
+  "projects": [
+    {
+      "id": "01-aegis-cap",
+      "title": "AEGIS CAP — Smart Assistive Cap for Visually Impaired People",
+      "category": [
+        "Hardware",
+        "Assistive Technology",
+        "Social Impact"
+      ],
+      "bucket": "featured",
+      "event": "FUSION Hardware Hackathon",
+      "team": "IGNIVOLT",
+      "date": "2026-12-05",
+      "duration": "24 hours",
+      "status": "Working core prototype",
+      "aiAssisted": true,
+      "problem": "Traditional white canes primarily detect ground-level obstacles; the prototype explores wearable detection for elevated and head-level obstacles.",
+      "role": [
+        "Designed the prototype structure.",
+        "Helped validate sensor attachments.",
+        "Verified AI-assisted code behavior before troubleshooting and fixing issues.",
+        "Participated in hardware architecture trade-offs under time constraints."
+      ],
+      "techUsed": [
+        "Arduino Uno",
+        "HC-SR04 ultrasonic sensors (x2)",
+        "Buzzer / mini speaker",
+        "Breadboard",
+        "Jumper wires",
+        "USB power bank"
+      ],
+      "workingFeatures": [
+        "Both ultrasonic sensors detected obstacles",
+        "Buzzer alerts triggered"
+      ],
+      "incompleteFeatures": [
+        "MicroSD prerecorded voice alert playback (left, right, ahead) did not work"
+      ],
+      "engineeringDecisions": [
+        {
+          "from": "Time-of-Flight sensors",
+          "to": "HC-SR04 ultrasonic sensors",
+          "reason": "Code compatibility issues"
+        },
+        {
+          "from": "Arduino Nano",
+          "to": "Arduino Uno",
+          "reason": "Configuration difficulties with sensors"
+        },
+        {
+          "from": "Li-ion batteries + voltage booster",
+          "to": "USB power bank",
+          "reason": "Unexpected voltage booster behavior"
+        }
+      ],
+      "repoUrl": null,
+      "demoUrl": null,
+      "localAssets": {
+        "photos": [
+          "assets/projects/01-aegis-cap/photos/aegis-cap-team-ignivolt.jpg",
+          "assets/projects/01-aegis-cap/photos/aegis-cap-demo-judging-2026-12-05.jpg",
+          "assets/projects/01-aegis-cap/photos/aegis-cap-prototype-top.jpg",
+          "assets/projects/01-aegis-cap/photos/aegis-cap-prototype-front.jpg"
+        ],
+        "poster": "assets/hackathons/fusion-hardware-2026/aegis-cap-fusion-poster.jpg",
+        "docs": [
+          "assets/hackathons/fusion-hardware-2026/Innvation_CAP.pdf"
+        ],
+        "docsDir": "assets/projects/01-aegis-cap/docs/"
+      },
+      "presentationRule": "Do not claim voice playback worked or independent Arduino programming expertise. Verify teammate consent & GPS stamp preference before publishing photos."
+    },
+    {
+      "id": "02-living-ecosystem",
+      "title": "Living Ecosystem",
+      "category": [
+        "Game Development",
+        "AI-assisted Software Engineering"
+      ],
+      "bucket": "featured",
+      "event": "VantixAI Prompt Wars (PromptWars 2026)",
+      "date": "2026-12-05",
+      "status": "Playable prototype",
+      "aiAssisted": true,
+      "role": [
+        "Developed concept",
+        "Prepared and supplied game data",
+        "Provided requirements and design direction",
+        "Built playable game using ChatGPT and Google Antigravity"
+      ],
+      "techUsed": [
+        "ChatGPT",
+        "Google Antigravity"
+      ],
+      "workingFeatures": [
+        "Playable core game"
+      ],
+      "incompleteFeatures": [
+        "Some originally envisioned gameplay mechanics pending"
+      ],
+      "repoUrl": null,
+      "demoUrl": null,
+      "localAssets": {
+        "screenshots": [
+          "assets/projects/02-living-ecosystem/screenshots/living-ecosystem-gameplay-01.png",
+          "assets/projects/02-living-ecosystem/screenshots/living-ecosystem-gameplay-02.png"
+        ],
+        "poster": "assets/hackathons/vantixai-prompt-wars-2026/vantixai-prompt-wars-poster.jpg",
+        "docs": [
+          "assets/hackathons/vantixai-prompt-wars-2026/vantixai-prompt-wars-2026-12-05.pdf"
+        ],
+        "screenshotsDir": "assets/projects/02-living-ecosystem/screenshots/",
+        "docsDir": "assets/projects/02-living-ecosystem/docs/"
+      }
+    },
+    {
+      "id": "03-repair-the-rule",
+      "title": "Repair the Rule",
+      "category": [
+        "Game Development",
+        "Logic",
+        "Creative Problem Solving"
+      ],
+      "bucket": "featured",
+      "event": "MeltdownHacks",
+      "date": null,
+      "status": "Playable and deployed (GitHub Pages)",
+      "aiAssisted": true,
+      "role": [
+        "Participated in concept and game development",
+        "Built playable implementation with AI assistance"
+      ],
+      "techUsed": [
+        "ChatGPT",
+        "Google Antigravity",
+        "GitHub Pages"
+      ],
+      "workingFeatures": [
+        "Playable game deployed on GitHub Pages"
+      ],
+      "incompleteFeatures": [
+        "Some originally envisioned gameplay features remain incomplete"
+      ],
+      "repoUrl": null,
+      "demoUrl": null,
+      "localAssets": {
+        "screenshotsDir": "assets/projects/03-repair-the-rule/screenshots/",
+        "docsDir": "assets/projects/03-repair-the-rule/docs/"
+      }
+    },
+    {
+      "id": "04-marsnav",
+      "title": "MarsNav",
+      "category": [
+        "AI-assisted Development",
+        "Experimental Application"
+      ],
+      "bucket": "experiments",
+      "event": "NASA Space Apps project exploration",
+      "date": null,
+      "status": "Experimental build; incomplete",
+      "aiAssisted": true,
+      "role": [
+        "Structured planned features",
+        "Planned application experience",
+        "Attempted implementation with Google Antigravity"
+      ],
+      "techUsed": [
+        "Google Antigravity"
+      ],
+      "challenges": [
+        "Map dataset integration failed",
+        "Interface became cluttered and cumbersome"
+      ],
+      "repoUrl": null,
+      "demoUrl": null,
+      "localAssets": {
+        "screenshotsDir": "assets/projects/04-marsnav/screenshots/",
+        "docsDir": "assets/projects/04-marsnav/docs/"
+      },
+      "presentationRule": "Do not claim MCP integration was implemented or attribute friend's later Claude Pro additions to me."
+    },
+    {
+      "id": "05-typedev",
+      "title": "TypeDev",
+      "category": [
+        "Web Development",
+        "Productivity"
+      ],
+      "bucket": "experiments",
+      "event": null,
+      "date": null,
+      "status": "Incomplete; ~80% frontend at last update",
+      "aiAssisted": false,
+      "techUsed": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Python"
+      ],
+      "incompleteFeatures": [
+        "Mistake detection",
+        "Spaced retrieval",
+        "Confirmed backend/deployment"
+      ],
+      "repoUrl": null,
+      "demoUrl": null,
+      "localAssets": {
+        "screenshotsDir": "assets/projects/05-typedev/screenshots/",
+        "docsDir": "assets/projects/05-typedev/docs/"
+      }
+    },
+    {
+      "id": "06-chemtrack",
+      "title": "ChemTrack",
+      "category": [
+        "Software Development",
+        "Database Application"
+      ],
+      "bucket": "experiments",
+      "event": "Pre-college (school days)",
+      "date": null,
+      "status": "Archived early learning experiment",
+      "aiAssisted": true,
+      "techUsed": [
+        "Python",
+        "MySQL",
+        "ChatGPT-assisted development"
+      ],
+      "repoUrl": null,
+      "demoUrl": null,
+      "localAssets": {
+        "docsDir": "assets/projects/06-chemtrack/docs/"
+      },
+      "presentationRule": "Early school learning experiment, not a college or independently engineered production project."
+    },
+    {
+      "id": "07-cv-archaeological-text-translator",
+      "title": "CV Archaeological Text Translator",
+      "category": [
+        "Computer Vision",
+        "AI Experimentation"
+      ],
+      "bucket": "experiments",
+      "event": null,
+      "date": null,
+      "status": "Unfinished experiment",
+      "aiAssisted": true,
+      "techUsed": [
+        "OpenCV",
+        "AI model integration (attempted)",
+        "Firebase (unsuccessful)"
+      ],
+      "repoUrl": null,
+      "demoUrl": null,
+      "localAssets": {
+        "screenshotsDir": "assets/projects/07-cv-archaeological-text-translator/screenshots/",
+        "docsDir": "assets/projects/07-cv-archaeological-text-translator/docs/"
+      },
+      "presentationRule": "Do not duplicate as 'OpenCV Text Classifier'; list under experiments only."
+    },
+    {
+      "id": "08-hackerrank-orchestrate",
+      "title": "HackerRank Orchestrate — Are the Campaigns Working?",
+      "category": [
+        "Coding Challenge",
+        "AI-assisted Problem Solving"
+      ],
+      "bucket": "challenges",
+      "event": "HackerRank Orchestrate",
+      "date": "2026-12",
+      "status": "Completed (~rank 3,500)",
+      "aiAssisted": true,
+      "techUsed": [
+        "Python"
+      ],
+      "repoUrl": "https://github.com/devaprasathk/Hackerrank_Orchestrate",
+      "demoUrl": null,
+      "localAssets": {
+        "docsDir": "assets/projects/08-hackerrank-orchestrate/docs/"
+      },
+      "presentationRule": "Include under coding challenges/achievements, not as a standalone software product."
+    },
+    {
+      "id": "09-mars-sentinel-map",
+      "title": "Mars Sentinel Map",
+      "category": [
+        "NASA Space Apps Challenge",
+        "Team Participation"
+      ],
+      "bucket": "hackathons",
+      "event": "NASA Space Apps Challenge",
+      "date": null,
+      "status": "Team submission",
+      "teamSize": 6,
+      "role": [
+        "Formal Team Lead",
+        "Prepared final presentation"
+      ],
+      "repoUrl": null,
+      "demoUrl": null,
+      "localAssets": {
+        "docs": [
+          "assets/hackathons/nasa-space-apps-2026/26CS066_NASA_Space_Apps_Challenge.pdf"
+        ],
+        "screenshotsDir": "assets/projects/09-mars-sentinel-map/screenshots/",
+        "docsDir": "assets/projects/09-mars-sentinel-map/docs/"
+      },
+      "presentationRule": "Technical map was developed by a teammate; do not claim technical build or coordination beyond the formal title and presentation."
+    },
+    {
+      "id": "10-smart-water-purification",
+      "title": "Smart Water Purification",
+      "category": [
+        "SIH",
+        "Social Impact Ideation"
+      ],
+      "bucket": "hackathons",
+      "event": "Smart India Hackathon 2026",
+      "date": null,
+      "status": "Idea stage; team not selected",
+      "role": [
+        "Team Leader",
+        "Designed and built solution structure",
+        "Coordinated team members (confirm wording)"
+      ],
+      "conceptExplored": [
+        "pH monitoring",
+        "Turbidity monitoring",
+        "TDS monitoring",
+        "Temperature monitoring",
+        "SMS fallback"
+      ],
+      "repoUrl": null,
+      "demoUrl": null,
+      "localAssets": {
+        "docsDir": "assets/projects/10-smart-water-purification/docs/"
+      },
+      "presentationRule": "Idea stage only; do not publish teammate full names."
+    }
+  ],
+  "credentials": [
+    {
+      "title": "Introduction to Cybersecurity",
+      "provider": "Cisco",
+      "label": "Certified / Digital badge",
+      "date": null,
+      "credentialId": null,
+      "verificationUrl": null,
+      "localFile": "assets/certificates/badges/cisco-intro-to-cybersecurity-YYYY-MM-DD.pdf",
+      "previewImage": "assets/certificates/badges/cisco-intro-to-cybersecurity-YYYY-MM-DD.png",
+      "notes": "Badge claimed on Credly."
+    },
+    {
+      "title": "AI Fundamentals: Foundations for Understanding AI",
+      "provider": "IBM SkillsBuild",
+      "label": "Certified / Digital badge",
+      "date": "2026-12-11",
+      "dateNote": "Approximate/from earlier email record; confirm exact date.",
+      "credentialId": null,
+      "verificationUrl": null,
+      "localFile": "assets/certificates/badges/ibm-ai-fundamentals-2026-12-11.pdf",
+      "previewImage": "assets/certificates/badges/ibm-ai-fundamentals-2026-12-11.png"
+    },
+    {
+      "title": "Claude Code 101",
+      "provider": "Anthropic (Claude Academy)",
+      "label": "Completion badge",
+      "date": "2026-11-27",
+      "dateNote": "Approximate/from earlier email record; confirm exact date.",
+      "credentialId": null,
+      "verificationUrl": null,
+      "localFile": "assets/certificates/badges/anthropic-claude-code-101-2026-11-27.pdf"
+    },
+    {
+      "title": "MATLAB Onramp",
+      "provider": "MathWorks | Training Services",
+      "label": "Course completed (certificate attached)",
+      "date": "2026-09-26",
+      "credentialId": null,
+      "verificationUrl": null,
+      "localFile": "assets/certificates/completed/mathworks-matlab-onramp-2026-09-26.pdf",
+      "previewImage": "assets/certificates/completed/mathworks-matlab-onramp-2026-09-26.jpg"
+    },
+    {
+      "title": "C Fundamentals",
+      "provider": "Coddy (coddy.tech)",
+      "label": "Course completed (certificate attached)",
+      "date": "2026-07-24",
+      "credentialId": "VO2AyT-c-0 W529 []",
+      "idVerificationNote": "Verify exact characters visually against PDF.",
+      "verificationUrl": null,
+      "localFile": "assets/certificates/completed/coddy-c-fundamentals-2026-07-24.pdf"
+    },
+    {
+      "title": "C Logic & Flow",
+      "provider": "Coddy (coddy.tech)",
+      "label": "Course completed (certificate attached)",
+      "date": "2026-10-04",
+      "credentialId": "VO2AyT-c-z2wlIY",
+      "idVerificationNote": "Verify exact characters visually against PDF.",
+      "verificationUrl": null,
+      "localFile": "assets/certificates/completed/coddy-c-logic-and-flow-2026-10-04.pdf"
+    },
+    {
+      "title": "AI Essentials (AI|E) Workshop",
+      "provider": "EC-Council",
+      "label": "Participation certificate",
+      "date": "2026-11-28",
+      "credentialId": null,
+      "verificationUrl": null,
+      "localFile": "assets/certificates/participation/ec-council-aie-workshop-2026-11-28.pdf",
+      "notes": "Workshop participation certificate attached."
+    },
+    {
+      "title": "AI Essentials (AI|E) Course",
+      "provider": "EC-Council",
+      "label": "Registered, not yet started",
+      "date": null,
+      "credentialId": null,
+      "verificationUrl": null,
+      "localFile": null
+    },
+    {
+      "title": "Packet Tracer learning",
+      "provider": "Cisco",
+      "label": "Started, not yet proceeded",
+      "date": null,
+      "localFile": null
+    },
+    {
+      "title": "Data Fundamentals",
+      "provider": "IBM",
+      "label": "Started, not yet proceeded",
+      "date": null,
+      "localFile": null
+    },
+    {
+      "title": "Data Storage module",
+      "provider": "AWS",
+      "label": "Registered, not yet started",
+      "date": null,
+      "localFile": null
+    },
+    {
+      "title": "AWS Foundations",
+      "provider": "AWS",
+      "label": "Registered, not yet started",
+      "date": null,
+      "localFile": null
+    }
+  ],
+  "events": [
+    {
+      "name": "FUSION Hardware Hackathon",
+      "project": "AEGIS CAP (Team IGNIVOLT)",
+      "date": "2026-12-05",
+      "outcome": "Working prototype (24-hour hackathon)",
+      "localFile": "assets/hackathons/fusion-hardware-2026/Innvation_CAP.pdf",
+      "posterImage": "assets/hackathons/fusion-hardware-2026/aegis-cap-fusion-poster.jpg"
+    },
+    {
+      "name": "VantixAI Prompt Wars (PromptWars 2026)",
+      "project": "Living Ecosystem",
+      "date": "2026-12-05",
+      "outcome": "Playable AI-assisted game",
+      "localFile": "assets/hackathons/vantixai-prompt-wars-2026/vantixai-prompt-wars-2026-12-05.pdf",
+      "posterImage": "assets/hackathons/vantixai-prompt-wars-2026/vantixai-prompt-wars-poster.jpg"
+    },
+    {
+      "name": "MeltdownHacks",
+      "project": "Repair the Rule",
+      "date": null,
+      "outcome": "Playable, deployed game (GitHub Pages)"
+    },
+    {
+      "name": "NASA Space Apps Challenge",
+      "project": "Mars Sentinel Map",
+      "date": null,
+      "outcome": "Team participation",
+      "localFile": "assets/hackathons/nasa-space-apps-2026/26CS066_NASA_Space_Apps_Challenge.pdf"
+    },
+    {
+      "name": "Smart India Hackathon 2026",
+      "project": "Smart Water Purification",
+      "date": null,
+      "outcome": "Idea stage; team not selected (Team Leader)"
+    },
+    {
+      "name": "HackerRank Orchestrate",
+      "project": "Are the Campaigns Working?",
+      "date": "2026-12",
+      "outcome": "Completed (~rank 3,500; Python)"
+    },
+    {
+      "name": "Bug Busters — MATLAB® Debugging Contest",
+      "project": "KPRIET Dept. of Biomedical Engineering",
+      "date": "2026-09-26",
+      "outcome": "Certificate of Participation",
+      "localFile": "assets/certificates/participation/kpriet-bug-busters-matlab-2026-09-26.pdf"
+    },
+    {
+      "name": "International Hackathon 5.O",
+      "project": null,
+      "date": "2026-11-18",
+      "dateNote": "From earlier email record; confirm exact date.",
+      "outcome": "Certificate of Participation"
+    }
+  ]
+}
