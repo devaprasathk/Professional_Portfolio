@@ -30,13 +30,19 @@ export function CredentialCard({ credential }: CredentialCardProps) {
       </div>
 
       {previewUrl && !thumbFailed && (
-        <img
-          src={previewUrl}
-          alt={`${credential.title} badge or certificate preview`}
-          className="cred-thumb"
-          loading="lazy"
-          onError={() => setThumbFailed(true)}
-        />
+        <a
+          href={fileUrl ?? verifyUrl ?? previewUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src={previewUrl}
+            alt={`${credential.title} badge or certificate preview`}
+            className="cred-thumb"
+            loading="lazy"
+            onError={() => setThumbFailed(true)}
+          />
+        </a>
       )}
 
       <div>

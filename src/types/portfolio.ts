@@ -136,5 +136,6 @@ export interface EventItem {
   dateNote?: string;
   outcome: string;
   localFile?: string | null;
+  previewImage?: string | null;
   posterImage?: string | null;
 }

@@ -548,7 +548,7 @@
       "title": "Introduction to Cybersecurity",
       "provider": "Cisco",
       "label": "Certified / Digital badge",
-      "date": null,
+      "date": "2026-11-15",
       "credentialId": null,
       "verificationUrl": null,
       "localFile": "assets/certificates/badges/cisco-intro-to-cybersecurity-YYYY-MM-DD.pdf",
@@ -560,9 +560,8 @@
       "provider": "IBM SkillsBuild",
       "label": "Certified / Digital badge",
       "date": "2026-12-11",
-      "dateNote": "Approximate/from earlier email record; confirm exact date.",
       "credentialId": null,
-      "verificationUrl": null,
+      "verificationUrl": "https://www.credly.com/go/j4jZebZF",
       "localFile": "assets/certificates/badges/ibm-ai-fundamentals-2026-12-11.pdf",
       "previewImage": "assets/certificates/badges/ibm-ai-fundamentals-2026-12-11.png"
     },
@@ -571,10 +570,10 @@
       "provider": "Anthropic (Claude Academy)",
       "label": "Completion badge",
       "date": "2026-11-27",
-      "dateNote": "Approximate/from earlier email record; confirm exact date.",
       "credentialId": null,
-      "verificationUrl": null,
-      "localFile": "assets/certificates/badges/anthropic-claude-code-101-2026-11-27.pdf"
+      "verificationUrl": "https://academy.claude.com/verify/0d9ec64a193f2d235cb1885f1533f370",
+      "localFile": "assets/certificates/badges/anthropic-claude-code-101-2026-11-27.pdf",
+      "previewImage": "assets/previews/certificates/anthropic-claude-code-101-2026-11-27.png"
     },
     {
       "title": "MATLAB Onramp",
@@ -591,10 +590,10 @@
       "provider": "Coddy (coddy.tech)",
       "label": "Course completed (certificate attached)",
       "date": "2026-07-24",
-      "credentialId": "VO2AyT-c-0 W529 []",
-      "idVerificationNote": "Verify exact characters visually against PDF.",
+      "credentialId": "VO2AyT-c-0xW5Z9",
       "verificationUrl": null,
-      "localFile": "assets/certificates/completed/coddy-c-fundamentals-2026-07-24.pdf"
+      "localFile": "assets/certificates/completed/coddy-c-fundamentals-2026-07-24.pdf",
+      "previewImage": "assets/previews/certificates/coddy-c-fundamentals-2026-07-24.png"
     },
     {
       "title": "C Logic & Flow",
@@ -602,19 +601,29 @@
       "label": "Course completed (certificate attached)",
       "date": "2026-10-04",
       "credentialId": "VO2AyT-c-z2wlIY",
-      "idVerificationNote": "Verify exact characters visually against PDF.",
       "verificationUrl": null,
-      "localFile": "assets/certificates/completed/coddy-c-logic-and-flow-2026-10-04.pdf"
+      "localFile": "assets/certificates/completed/coddy-c-logic-and-flow-2026-10-04.pdf",
+      "previewImage": "assets/previews/certificates/coddy-c-logic-and-flow-2026-10-04.png"
     },
     {
       "title": "AI Essentials (AI|E) Workshop",
       "provider": "EC-Council",
       "label": "Participation certificate",
       "date": "2026-11-28",
-      "credentialId": null,
+      "credentialId": "ECC-AI-2826",
       "verificationUrl": null,
       "localFile": "assets/certificates/participation/ec-council-aie-workshop-2026-11-28.pdf",
-      "notes": "Workshop participation certificate attached."
+      "previewImage": "assets/previews/certificates/ec-council-aie-workshop-2026-11-28.png"
+    },
+    {
+      "title": "Bug Busters — MATLAB® Debugging Contest",
+      "provider": "KPRIET Dept. of Biomedical Engineering",
+      "label": "Participation certificate",
+      "date": "2026-09-26",
+      "credentialId": null,
+      "verificationUrl": null,
+      "localFile": "assets/certificates/participation/kpriet-bug-busters-matlab-2026-09-26.pdf",
+      "previewImage": "assets/previews/certificates/kpriet-bug-busters-matlab-2026-09-26.png"
     },
     {
       "title": "AI Essentials (AI|E) Course",
@@ -701,7 +710,8 @@
       "project": "KPRIET Dept. of Biomedical Engineering",
       "date": "2026-09-26",
       "outcome": "Certificate of Participation",
-      "localFile": "assets/certificates/participation/kpriet-bug-busters-matlab-2026-09-26.pdf"
+      "localFile": "assets/certificates/participation/kpriet-bug-busters-matlab-2026-09-26.pdf",
+      "previewImage": "assets/previews/certificates/kpriet-bug-busters-matlab-2026-09-26.png"
     },
     {
       "name": "International Hackathon 5.O",

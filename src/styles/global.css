@@ -1060,6 +1060,16 @@ a:hover {
   padding: 6px;
 }
 
+.timeline-thumb {
+  width: 100%;
+  max-width: 140px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--bg-ivory);
+  border: 1px solid var(--border-stone);
+  border-radius: var(--radius-sm);
+}
+
 /* Case Study Page */
 .case-study-header {
   padding-block: var(--space-7) var(--space-6);

@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import type { EventItem } from '../types/portfolio';
 import { formatPortfolioDate, resolveAssetUrl } from '../utils/portfolio';
 
@@ -8,8 +9,10 @@ interface TimelineItemProps {
 }
 
 export function TimelineItem({ event, linkedProjectId, onOpenProject }: TimelineItemProps) {
+  const [thumbFailed, setThumbFailed] = useState(false);
   const formattedDate = formatPortfolioDate(event.date);
   const fileUrl = resolveAssetUrl(event.localFile);
+  const previewUrl = resolveAssetUrl(event.previewImage);
   const posterUrl = resolveAssetUrl(event.posterImage);
 
   return (
@@ -18,6 +21,22 @@ export function TimelineItem({ event, linkedProjectId, onOpenProject }: Timeline
         <div aria-label={formattedDate ? undefined : 'Date unrecorded'}>
           {formattedDate ?? '—'}
         </div>
+        {previewUrl && !thumbFailed && (
+          <a
+            href={fileUrl ?? previewUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ display: 'block', marginTop: '10px' }}
+          >
+            <img
+              src={previewUrl}
+              alt={`${event.name} certificate preview`}
+              className="timeline-thumb"
+              loading="lazy"
+              onError={() => setThumbFailed(true)}
+            />
+          </a>
+        )}
       </div>
       <div>
         <h3 className="card-title" style={{ marginBottom: '4px' }}>
