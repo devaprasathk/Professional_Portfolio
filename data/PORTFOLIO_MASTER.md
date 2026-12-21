@@ -618,7 +618,8 @@ Show under experiments or learning projects, not featured completed projects.
 ### Details
 
 - Programming language: Python.
-- Approximate ranking: 3,500.
+- Verified final rank: **#3,345 / 4,459** (December 2026 edition).
+- Certificate image: `assets/projects/08-hackerrank-orchestrate/docs/hackerrank-orchestrate-rank-3345.png`.
 - Completed the challenge successfully.
 - Uploaded the solution to GitHub.
 - Completed it the night before an examination.
@@ -716,8 +717,8 @@ Use distinct portfolio labels to maintain credential accuracy:
 
 | Course / Credential | Provider | Portfolio Label | Date / ID / Local File / Notes |
 |---|---|---|---|
-| Introduction to Cybersecurity | Cisco | Certified / Digital badge | Issued **15 November 2026**. Badge claimed on Credly (`assets/certificates/badges/cisco-intro-to-cybersecurity-YYYY-MM-DD.pdf` & `.png`). Public Credly URL pending. |
-| AI Fundamentals: Foundations for Understanding AI | IBM SkillsBuild | Certified / Digital badge | Issued **11 December 2026**. Verify: https://www.credly.com/go/j4jZebZF. Files: `assets/certificates/badges/ibm-ai-fundamentals-2026-12-11.pdf` & `.png`. |
+| Introduction to Cybersecurity | Cisco | Certified / Digital badge | Issued **15 November 2026**. Verify: https://www.credly.com/badges/0da56173-6492-43dc-958c-5c81cd9e845c/public_url (`assets/certificates/badges/cisco-intro-to-cybersecurity-YYYY-MM-DD.pdf` & `.png`). |
+| AI Fundamentals: Foundations for Understanding AI | IBM SkillsBuild | Certified / Digital badge | Issued **11 December 2026**. Verify: https://www.credly.com/badges/3bae6d14-7b03-4b09-ae5e-1298a74213f9/public_url. Files: `assets/certificates/badges/ibm-ai-fundamentals-2026-12-11.pdf` & `.png`. |
 | Claude Code 101 | Anthropic (Claude Academy) | Completion badge | Issued **27 November 2026**. Verify: https://academy.claude.com/verify/0d9ec64a193f2d235cb1885f1533f370. File: `assets/certificates/badges/anthropic-claude-code-101-2026-11-27.pdf`. |
 | MATLAB Onramp | MathWorks \| Training Services | Course completed (certificate attached) | 100% self-paced course completed **26 September 2026**. Name: Deva Prasath K. Signed by Director, Training Services. Files: `assets/certificates/completed/mathworks-matlab-onramp-2026-09-26.pdf` & `.jpg`. |
 | C Fundamentals | Coddy (`coddy.tech`) | Course completed (certificate attached) | Completed **24 July 2026**. Provider confirmed from PDF metadata. Name: Deva Prasath K. Signed by Kevin Spektor, CTO. Certification ID: `VO2AyT-c-0xW5Z9`. File: `assets/certificates/completed/coddy-c-fundamentals-2026-07-24.pdf`. |
@@ -747,7 +748,7 @@ Use distinct portfolio labels to maintain credential accuracy:
 | MeltdownHacks | Repair the Rule | Pending | Playable, deployed game (GitHub Pages). |
 | NASA Space Apps Challenge | Mars Sentinel Map | Pending | Team participation (formal Team Lead; prepared final presentation). |
 | Smart India Hackathon 2026 | Smart Water Purification | 10 September 2026 | Idea stage; team not selected. Role: Team Leader (designed/built solution structure; coordinated team members). Teammates' full names excluded. Certificate No.: `KPRIET/SIIH-CHY-15` (`assets/certificates/participation/kpriet-sih-internal-2026-09-10.pdf`). |
-| HackerRank Orchestrate | Are the Campaigns Working? | December 2026 | Successfully completed (~rank 3,500; Python). |
+| HackerRank Orchestrate | Are the Campaigns Working? | December 2026 | Completed — Final Rank **#3,345 / 4,459** (Python; `assets/projects/08-hackerrank-orchestrate/docs/hackerrank-orchestrate-rank-3345.png`). |
 | Bug Busters — MATLAB® Debugging Contest | Contest participation (Dept. of Biomedical Engineering, KPRIET) | 26 September 2026 | Certificate of Participation (`assets/certificates/participation/kpriet-bug-busters-matlab-2026-09-26.pdf`). Faculty Incharge: Ms. Monisha R, Ms. Nivethitha M. |
 | International Hackathon 5.O | Hackathon participation (Round 1 — KIT Coimbatore & ECLearnix) | 14 November 2026 | Certificate of Participation (`assets/certificates/participation/kit-international-hackathon-5-0-2026-11-14.pdf`, ID: `GCMUJ1RO3SZ3C`, verify: https://admin.eclearnix.com/credential-validation). List strictly as participation without inventing project details. |
 

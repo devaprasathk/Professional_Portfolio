@@ -301,7 +301,7 @@
         "Some originally envisioned gameplay mechanics pending"
       ],
       "repoUrl": null,
-      "demoUrl": null,
+      "demoUrl": "https://living-ecosystem-survival.vercel.app",
       "localAssets": {
         "screenshots": [
           "assets/projects/02-living-ecosystem/screenshots/living-ecosystem-gameplay-01.png",
@@ -374,7 +374,7 @@
         "Map dataset integration failed",
         "Interface became cluttered and cumbersome"
       ],
-      "repoUrl": null,
+      "repoUrl": "https://github.com/devaprasathk/Mars_Navigation",
       "demoUrl": null,
       "localAssets": {
         "screenshotsDir": "assets/projects/04-marsnav/screenshots/",
@@ -407,7 +407,7 @@
         "Spaced retrieval",
         "Confirmed backend/deployment"
       ],
-      "repoUrl": null,
+      "repoUrl": "https://github.com/devaprasathk/TypeDev",
       "demoUrl": null,
       "localAssets": {
         "screenshotsDir": "assets/projects/05-typedev/screenshots/",
@@ -473,7 +473,7 @@
       "bucket": "challenges",
       "event": "HackerRank Orchestrate",
       "date": "2026-12",
-      "status": "Completed (~rank 3,500)",
+      "status": "Completed (Rank #3,345 / 4,459)",
       "aiAssisted": true,
       "techUsed": [
         "Python"
@@ -481,6 +481,9 @@
       "repoUrl": "https://github.com/devaprasathk/Hackerrank_Orchestrate",
       "demoUrl": null,
       "localAssets": {
+        "screenshots": [
+          "assets/projects/08-hackerrank-orchestrate/docs/hackerrank-orchestrate-rank-3345.png"
+        ],
         "docsDir": "assets/projects/08-hackerrank-orchestrate/docs/"
       },
       "presentationRule": "Include under coding challenges/achievements, not as a standalone software product."
@@ -505,7 +508,8 @@
       "demoUrl": null,
       "localAssets": {
         "docs": [
-          "assets/hackathons/nasa-space-apps-2026/26CS066_NASA_Space_Apps_Challenge.pdf"
+          "assets/hackathons/nasa-space-apps-2026/26CS066_NASA_Space_Apps_Challenge.pdf",
+          "assets/projects/09-mars-sentinel-map/docs/mars-sentinel-demo.webm"
         ],
         "screenshotsDir": "assets/projects/09-mars-sentinel-map/screenshots/",
         "docsDir": "assets/projects/09-mars-sentinel-map/docs/"
@@ -539,7 +543,8 @@
       "demoUrl": null,
       "localAssets": {
         "docs": [
-          "assets/certificates/participation/kpriet-sih-internal-2026-09-10.pdf"
+          "assets/certificates/participation/kpriet-sih-internal-2026-09-10.pdf",
+          "assets/projects/10-smart-water-purification/docs/hydrosmart-jharkhand-sih-2026.pptx"
         ],
         "docsDir": "assets/projects/10-smart-water-purification/docs/"
       },
@@ -553,7 +558,7 @@
       "label": "Certified / Digital badge",
       "date": "2026-11-15",
       "credentialId": null,
-      "verificationUrl": null,
+      "verificationUrl": "https://www.credly.com/badges/0da56173-6492-43dc-958c-5c81cd9e845c/public_url",
       "localFile": "assets/certificates/badges/cisco-intro-to-cybersecurity-YYYY-MM-DD.pdf",
       "previewImage": "assets/certificates/badges/cisco-intro-to-cybersecurity-YYYY-MM-DD.png",
       "notes": "Badge claimed on Credly."
@@ -564,7 +569,7 @@
       "label": "Certified / Digital badge",
       "date": "2026-12-11",
       "credentialId": null,
-      "verificationUrl": "https://www.credly.com/go/j4jZebZF",
+      "verificationUrl": "https://www.credly.com/badges/3bae6d14-7b03-4b09-ae5e-1298a74213f9/public_url",
       "localFile": "assets/certificates/badges/ibm-ai-fundamentals-2026-12-11.pdf",
       "previewImage": "assets/certificates/badges/ibm-ai-fundamentals-2026-12-11.png"
     },
@@ -759,7 +764,9 @@
       "name": "HackerRank Orchestrate",
       "project": "Are the Campaigns Working?",
       "date": "2026-12",
-      "outcome": "Completed (~rank 3,500; Python)"
+      "outcome": "Completed — Final Rank #3,345 / 4,459 (AI agent; Python)",
+      "localFile": "assets/projects/08-hackerrank-orchestrate/docs/hackerrank-orchestrate-rank-3345.png",
+      "previewImage": "assets/projects/08-hackerrank-orchestrate/docs/hackerrank-orchestrate-rank-3345.png"
     },
     {
       "name": "Bug Busters — MATLAB® Debugging Contest",
