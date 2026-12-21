@@ -126,6 +126,21 @@ export function getPhotoCaption(filePath: string, projectTitle: string): string 
   if (filename.includes('gameplay-02')) {
     return 'Living Ecosystem gameplay screenshot (view 2).';
   }
+  if (filename.includes('living-ecosystem-gameplay-')) {
+    const num = filename.match(/gameplay-(\d+)/)?.[1] ?? '';
+    return `Living Ecosystem gameplay screenshot${num ? ` (view ${Number(num)})` : ''}.`;
+  }
+  if (filename.includes('marsnav-hud')) {
+    return 'MarsNav interface prototype (local dev build, 14 November 2026).';
+  }
+  if (filename.includes('typedev-screen-')) {
+    const num = filename.match(/screen-(\d+)/)?.[1] ?? '';
+    return `TypeDev frontend interface${num ? ` (view ${Number(num)})` : ''}.`;
+  }
+  if (filename.includes('mars-sentinel-')) {
+    const num = filename.match(/sentinel-(\d+)/)?.[1] ?? '';
+    return `Mars Sentinel Map (NASA Space Apps Challenge${num ? ` — view ${Number(num)}` : ''}).`;
+  }
   if (filename.includes('poster')) {
     return `${projectTitle} event poster.`;
   }

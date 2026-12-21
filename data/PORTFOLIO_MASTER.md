@@ -692,7 +692,7 @@ Water purification for rural and mining areas.
 
 - Served as Team Leader.
 - Designed and built the solution structure.
-- Coordinated team members. *(Verification pending: confirm "coordinating" vs. "coding with" team members.)*
+- Coordinated team members.
 
 ### Outcome
 
@@ -746,7 +746,7 @@ Use distinct portfolio labels to maintain credential accuracy:
 | FUSION Hardware Hackathon | AEGIS CAP (Team IGNIVOLT) | 5 December 2026 | Working prototype (24-hour hackathon). Photos filed in `assets/projects/01-aegis-cap/photos/`. |
 | VantixAI Prompt Wars *(same event as PromptWars 2026)* | Living Ecosystem | Pending | Playable AI-assisted game. Do not duplicate as a separate event. |
 | MeltdownHacks | Repair the Rule | Pending | Playable, deployed game (GitHub Pages). |
-| NASA Space Apps Challenge | Mars Sentinel Map | Pending | Team participation (formal Team Lead; prepared final presentation). |
+| NASA Space Apps Challenge | Mars Sentinel Map | 14–15 November 2026 | Team participation (formal Team Lead; prepared final presentation). Demo link: https://drive.google.com/file/d/1HRgwAd4kM9SnvtVV20MRcvQ14NFTeDDe/view?usp=drive_link. |
 | Smart India Hackathon 2026 | Smart Water Purification | 10 September 2026 | Idea stage; team not selected. Role: Team Leader (designed/built solution structure; coordinated team members). Teammates' full names excluded. Certificate No.: `KPRIET/SIIH-CHY-15` (`assets/certificates/participation/kpriet-sih-internal-2026-09-10.pdf`). |
 | HackerRank Orchestrate | Are the Campaigns Working? | December 2026 | Completed — Final Rank **#3,345 / 4,459** (Python; `assets/projects/08-hackerrank-orchestrate/docs/hackerrank-orchestrate-rank-3345.png`). |
 | Bug Busters — MATLAB® Debugging Contest | Contest participation (Dept. of Biomedical Engineering, KPRIET) | 26 September 2026 | Certificate of Participation (`assets/certificates/participation/kpriet-bug-busters-matlab-2026-09-26.pdf`). Faculty Incharge: Ms. Monisha R, Ms. Nivethitha M. |
@@ -776,7 +776,7 @@ Additional information:
 **GitHub profile:** https://github.com/devaprasathk  
 **LeetCode profile:** https://leetcode.com/u/76WKwEQC1m/  
 **HackerRank profile:** https://www.hackerrank.com/profile/devprasath2005  
-**X (Twitter):** Not yet provided.
+**X (Twitter):** No account.
 
 **Verified project repository supplied:**
 

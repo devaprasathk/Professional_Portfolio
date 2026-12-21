@@ -270,7 +270,7 @@
         ],
         "docsDir": "assets/projects/01-aegis-cap/docs/"
       },
-      "presentationRule": "Do not claim voice playback worked or independent Arduino programming expertise. Verify teammate consent & GPS stamp preference before publishing photos."
+      "presentationRule": "Do not claim voice playback worked or independent Arduino programming expertise. Teammate photo consent confirmed by owner."
     },
     {
       "id": "02-living-ecosystem",
@@ -305,7 +305,11 @@
       "localAssets": {
         "screenshots": [
           "assets/projects/02-living-ecosystem/screenshots/living-ecosystem-gameplay-01.png",
-          "assets/projects/02-living-ecosystem/screenshots/living-ecosystem-gameplay-02.png"
+          "assets/projects/02-living-ecosystem/screenshots/living-ecosystem-gameplay-02.png",
+          "assets/projects/02-living-ecosystem/screenshots/living-ecosystem-gameplay-03.png",
+          "assets/projects/02-living-ecosystem/screenshots/living-ecosystem-gameplay-04.png",
+          "assets/projects/02-living-ecosystem/screenshots/living-ecosystem-gameplay-05.png",
+          "assets/projects/02-living-ecosystem/screenshots/living-ecosystem-gameplay-06.png"
         ],
         "poster": "assets/hackathons/vantixai-prompt-wars-2026/vantixai-prompt-wars-poster.jpg",
         "docs": [
@@ -377,6 +381,9 @@
       "repoUrl": "https://github.com/devaprasathk/Mars_Navigation",
       "demoUrl": null,
       "localAssets": {
+        "screenshots": [
+          "assets/projects/04-marsnav/screenshots/marsnav-hud-2026-11-14.png"
+        ],
         "screenshotsDir": "assets/projects/04-marsnav/screenshots/",
         "docsDir": "assets/projects/04-marsnav/docs/"
       },
@@ -410,6 +417,13 @@
       "repoUrl": "https://github.com/devaprasathk/TypeDev",
       "demoUrl": null,
       "localAssets": {
+        "screenshots": [
+          "assets/projects/05-typedev/screenshots/typedev-screen-01.png",
+          "assets/projects/05-typedev/screenshots/typedev-screen-02.png",
+          "assets/projects/05-typedev/screenshots/typedev-screen-03.png",
+          "assets/projects/05-typedev/screenshots/typedev-screen-04.png",
+          "assets/projects/05-typedev/screenshots/typedev-screen-05.png"
+        ],
         "screenshotsDir": "assets/projects/05-typedev/screenshots/",
         "docsDir": "assets/projects/05-typedev/docs/"
       }
@@ -497,7 +511,7 @@
       ],
       "bucket": "hackathons",
       "event": "NASA Space Apps Challenge",
-      "date": null,
+      "date": "2026-11-14",
       "status": "Team submission",
       "teamSize": 6,
       "role": [
@@ -505,8 +519,14 @@
         "Prepared final presentation"
       ],
       "repoUrl": null,
-      "demoUrl": null,
+      "demoUrl": "https://drive.google.com/file/d/1HRgwAd4kM9SnvtVV20MRcvQ14NFTeDDe/view?usp=drive_link",
       "localAssets": {
+        "screenshots": [
+          "assets/projects/09-mars-sentinel-map/screenshots/mars-sentinel-01.png",
+          "assets/projects/09-mars-sentinel-map/screenshots/mars-sentinel-02.png",
+          "assets/projects/09-mars-sentinel-map/screenshots/mars-sentinel-03.png",
+          "assets/projects/09-mars-sentinel-map/screenshots/mars-sentinel-04.png"
+        ],
         "docs": [
           "assets/hackathons/nasa-space-apps-2026/26CS066_NASA_Space_Apps_Challenge.pdf",
           "assets/projects/09-mars-sentinel-map/docs/mars-sentinel-demo.webm"
@@ -530,7 +550,7 @@
       "role": [
         "Team Leader",
         "Designed and built solution structure",
-        "Coordinated team members (confirm wording)"
+        "Coordinated team members"
       ],
       "conceptExplored": [
         "pH monitoring",
@@ -748,7 +768,8 @@
     {
       "name": "NASA Space Apps Challenge",
       "project": "Mars Sentinel Map",
-      "date": null,
+      "date": "2026-11-14",
+      "dateNote": "14–15 November 2026",
       "outcome": "Team participation",
       "localFile": "assets/hackathons/nasa-space-apps-2026/26CS066_NASA_Space_Apps_Challenge.pdf"
     },
