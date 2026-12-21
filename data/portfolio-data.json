@@ -521,7 +521,7 @@
       ],
       "bucket": "hackathons",
       "event": "Smart India Hackathon 2026",
-      "date": null,
+      "date": "2026-09-10",
       "status": "Idea stage; team not selected",
       "role": [
         "Team Leader",
@@ -538,6 +538,9 @@
       "repoUrl": null,
       "demoUrl": null,
       "localAssets": {
+        "docs": [
+          "assets/certificates/participation/kpriet-sih-internal-2026-09-10.pdf"
+        ],
         "docsDir": "assets/projects/10-smart-water-purification/docs/"
       },
       "presentationRule": "Idea stage only; do not publish teammate full names."
@@ -626,6 +629,57 @@
       "previewImage": "assets/previews/certificates/kpriet-bug-busters-matlab-2026-09-26.png"
     },
     {
+      "title": "International Hackathon 5.O (Round 1)",
+      "provider": "KIT – Coimbatore & ECLearnix EdTech LLC, USA",
+      "label": "Participation certificate",
+      "date": "2026-11-14",
+      "credentialId": "GCMUJ1RO3SZ3C",
+      "verificationUrl": "https://admin.eclearnix.com/credential-validation",
+      "localFile": "assets/certificates/participation/kit-international-hackathon-5-0-2026-11-14.pdf",
+      "previewImage": "assets/previews/certificates/kit-international-hackathon-5-0-2026-11-14.png"
+    },
+    {
+      "title": "Smart India Hackathon 2026 (Internal Hackathon)",
+      "provider": "KPR Institute of Engineering and Technology",
+      "label": "Participation certificate",
+      "date": "2026-09-10",
+      "credentialId": "KPRIET/SIIH-CHY-15",
+      "verificationUrl": null,
+      "localFile": "assets/certificates/participation/kpriet-sih-internal-2026-09-10.pdf",
+      "previewImage": "assets/previews/certificates/kpriet-sih-internal-2026-09-10.png"
+    },
+    {
+      "title": "Anatomy of an AI Agent Hijack: Breaking Multi-Agent Workflows",
+      "provider": "EC-Council (Webinar)",
+      "label": "Participation certificate",
+      "date": "2026-11-19",
+      "credentialId": "ECC-AI-1926",
+      "verificationUrl": null,
+      "localFile": "assets/certificates/participation/ec-council-ai-agent-hijack-webinar-2026-11-19.pdf",
+      "previewImage": "assets/previews/certificates/ec-council-ai-agent-hijack-webinar-2026-11-19.png"
+    },
+    {
+      "title": "Integrated Circuits & Biomedical Innovations",
+      "provider": "EduCare Taiwan (Webinar)",
+      "label": "Participation certificate",
+      "date": "2026-11-20",
+      "credentialId": null,
+      "verificationUrl": null,
+      "localFile": "assets/certificates/participation/educare-taiwan-ic-biomedical-webinar-2026-11-20.pdf",
+      "previewImage": "assets/previews/certificates/educare-taiwan-ic-biomedical-webinar-2026-11-20.png"
+    },
+    {
+      "title": "Hands-Only CPR Awareness Session",
+      "provider": "American Heart Association / AIIMS / Ganga Medical Centre",
+      "label": "Participation certificate",
+      "date": "2026-10-10",
+      "credentialId": null,
+      "verificationUrl": null,
+      "localFile": "assets/certificates/participation/aha-ganga-hands-only-cpr-2026-10-10.pdf",
+      "previewImage": "assets/previews/certificates/aha-ganga-hands-only-cpr-2026-10-10.png",
+      "notes": "Participation certificate (not a certifying or credentialing course)."
+    },
+    {
       "title": "AI Essentials (AI|E) Course",
       "provider": "EC-Council",
       "label": "Registered, not yet started",
@@ -696,8 +750,10 @@
     {
       "name": "Smart India Hackathon 2026",
       "project": "Smart Water Purification",
-      "date": null,
-      "outcome": "Idea stage; team not selected (Team Leader)"
+      "date": "2026-09-10",
+      "outcome": "Idea stage; team not selected (Team Leader)",
+      "localFile": "assets/certificates/participation/kpriet-sih-internal-2026-09-10.pdf",
+      "previewImage": "assets/previews/certificates/kpriet-sih-internal-2026-09-10.png"
     },
     {
       "name": "HackerRank Orchestrate",
@@ -716,9 +772,10 @@
     {
       "name": "International Hackathon 5.O",
       "project": null,
-      "date": "2026-11-18",
-      "dateNote": "From earlier email record; confirm exact date.",
-      "outcome": "Certificate of Participation"
+      "date": "2026-11-14",
+      "outcome": "Certificate of Participation (Round 1 — KIT Coimbatore & ECLearnix)",
+      "localFile": "assets/certificates/participation/kit-international-hackathon-5-0-2026-11-14.pdf",
+      "previewImage": "assets/previews/certificates/kit-international-hackathon-5-0-2026-11-14.png"
     }
   ]
 }

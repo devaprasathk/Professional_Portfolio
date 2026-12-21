@@ -723,6 +723,9 @@ Use distinct portfolio labels to maintain credential accuracy:
 | C Fundamentals | Coddy (`coddy.tech`) | Course completed (certificate attached) | Completed **24 July 2026**. Provider confirmed from PDF metadata. Name: Deva Prasath K. Signed by Kevin Spektor, CTO. Certification ID: `VO2AyT-c-0xW5Z9`. File: `assets/certificates/completed/coddy-c-fundamentals-2026-07-24.pdf`. |
 | C Logic & Flow | Coddy (`coddy.tech`) | Course completed (certificate attached) | Completed **4 October 2026**. Provider confirmed from PDF metadata. Name: Deva Prasath K. Signed by Kevin Spektor, CTO. Certification ID: `VO2AyT-c-z2wlIY`. File: `assets/certificates/completed/coddy-c-logic-and-flow-2026-10-04.pdf`. |
 | AI Essentials (`AI\|E`) Workshop | EC-Council | Participation certificate | Workshop participation certificate received (**28 November 2026**, Event Code: `ECC-AI-2826`). File: `assets/certificates/participation/ec-council-aie-workshop-2026-11-28.pdf`. |
+| Anatomy of an AI Agent Hijack: Breaking Multi-Agent Workflows | EC-Council (Webinar) | Participation certificate | Webinar participation certificate (**19 November 2026**, Event Code: `ECC-AI-1926`, Speakers: Binay Roy & Maria Mehwish). File: `assets/certificates/participation/ec-council-ai-agent-hijack-webinar-2026-11-19.pdf`. |
+| Integrated Circuits & Biomedical Innovations | EduCare Taiwan (Webinar) | Participation certificate | Webinar participation certificate (**20 November 2026**). File: `assets/certificates/participation/educare-taiwan-ic-biomedical-webinar-2026-11-20.pdf`. |
+| Hands-Only CPR Awareness Session | American Heart Association / AIIMS / Ganga Medical Centre | Participation certificate | Participation certificate (**10 October 2026**; not a certifying or credentialing course). File: `assets/certificates/participation/aha-ganga-hands-only-cpr-2026-10-10.pdf`. |
 | AI Essentials (`AI\|E`) Course | EC-Council | Registered, not yet started | Registered; learning planned to start soon. Do not display as completed or certified. |
 | Packet Tracer learning | Cisco | Started, not yet proceeded | Just started; no completion/badge yet. |
 | Data Fundamentals | IBM | Started, not yet proceeded | Started; not yet progressed/completed. |
@@ -743,10 +746,10 @@ Use distinct portfolio labels to maintain credential accuracy:
 | VantixAI Prompt Wars *(same event as PromptWars 2026)* | Living Ecosystem | Pending | Playable AI-assisted game. Do not duplicate as a separate event. |
 | MeltdownHacks | Repair the Rule | Pending | Playable, deployed game (GitHub Pages). |
 | NASA Space Apps Challenge | Mars Sentinel Map | Pending | Team participation (formal Team Lead; prepared final presentation). |
-| Smart India Hackathon 2026 | Smart Water Purification | Pending | Idea stage; team not selected. Role: Team Leader (designed/built solution structure; coordinated team members). Teammates' full names excluded. |
+| Smart India Hackathon 2026 | Smart Water Purification | 10 September 2026 | Idea stage; team not selected. Role: Team Leader (designed/built solution structure; coordinated team members). Teammates' full names excluded. Certificate No.: `KPRIET/SIIH-CHY-15` (`assets/certificates/participation/kpriet-sih-internal-2026-09-10.pdf`). |
 | HackerRank Orchestrate | Are the Campaigns Working? | December 2026 | Successfully completed (~rank 3,500; Python). |
 | Bug Busters — MATLAB® Debugging Contest | Contest participation (Dept. of Biomedical Engineering, KPRIET) | 26 September 2026 | Certificate of Participation (`assets/certificates/participation/kpriet-bug-busters-matlab-2026-09-26.pdf`). Faculty Incharge: Ms. Monisha R, Ms. Nivethitha M. |
-| International Hackathon 5.O | Hackathon participation | ~18 November 2026 *(confirm file/date)* | Certificate of Participation. List strictly as participation without inventing project details. |
+| International Hackathon 5.O | Hackathon participation (Round 1 — KIT Coimbatore & ECLearnix) | 14 November 2026 | Certificate of Participation (`assets/certificates/participation/kit-international-hackathon-5-0-2026-11-14.pdf`, ID: `GCMUJ1RO3SZ3C`, verify: https://admin.eclearnix.com/credential-validation). List strictly as participation without inventing project details. |
 
 **Excluded / omitted events (registered only, non-participation, or college induction — do not publish):**
 - PayPal AI Hackathon 2026 (registered only).
